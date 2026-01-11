@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    /* Enterprise Premium Theme Rules */
+    /* Base Neutral Scale */
+    --bg-canvas: #f8fafc;
+    /* Slate 50 */
+
+    /* Text Colors - High Contrast & Readable */
+    --text-primary: #0f172a;
+    /* Slate 900 */
+    --text-secondary: #475569;
+    /* Slate 600 */
+    --text-tertiary: #94a3b8;
+    /* Slate 400 */
+
+    /* Border Colors for Glass */
+    --border-glass: rgba(255, 255, 255, 0.5);
+    --border-subtle: rgba(226, 232, 240, 0.6);
+
+    /* Status Colors (Muted/Professional) */
+    --status-success: #059669;
+    --status-info: #0284c7;
+    --status-warning: #d97706;
+    --status-error: #dc2626;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Premium Aurora Gradient Background */
+    background-color: #f3f4f6;
+    background-image:
+        radial-gradient(at 0% 0%, rgba(165, 180, 252, 0.6) 0px, transparent 50%),
+        /* Indigo-300 */
+        radial-gradient(at 100% 0%, rgba(167, 243, 208, 0.5) 0px, transparent 50%),
+        /* Emerald-200 */
+        radial-gradient(at 100% 100%, rgba(253, 230, 138, 0.5) 0px, transparent 50%),
+        /* Amber-200 */
+        radial-gradient(at 0% 100%, rgba(221, 214, 254, 0.5) 0px, transparent 50%);
+    /* Violet-200 */
+    background-attachment: fixed;
+    /* Ensures gradient stays while scrolling */
+
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+}
+
+/* Glass Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.5);
+    border-radius: 4px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.7);
+    border: 2px solid transparent;
+    background-clip: content-box;
+}

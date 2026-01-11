@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+*.pyo
+venv
+.git
+.env
+.vscode
+.DS_Store
+dataset
+logs
+model.h5

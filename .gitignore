@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+venv
+.env
+
+# Build Outputs
+.next
+build
+dist
+*.pyc
+__pycache__
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode
+.idea
+
+# Datasets & Models (Large Files) -> Use DVC or download manually
+backend/dataset
+backend/model.h5
+backend/logs
